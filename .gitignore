@@ -1,0 +1,29 @@
+# Build outputs
+/build
+/app/build
+/*.iml
+/.gradle
+/.idea
+/local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Gradle wrapper (optional - some commit it)
+gradle/wrapper/gradle-wrapper.jar
+
+# Audio files (large, regenerated)
+/app/src/main/res/raw/*.wav
+/app/src/main/res/raw/*.mp3
+*.wav
+*.mp3
+*.ogg
+*.flac
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp

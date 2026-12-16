@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">MusicDAW</string>
+    <string name="editor_title">Editor</string>
+    <string name="create_project">Create Project</string>
+    <string name="project_name_hint">Project Name</string>
+    <string name="untitled_project">Untitled Project</string>
+    <string name="audio_track">Audio Track</string>
+    <string name="midi_track">MIDI Track</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="stop">Stop</string>
+    <string name="record">Record</string>
+    <string name="rewind">Rewind</string>
+    <string name="forward">Forward</string>
+    <string name="mute">Mute</string>
+    <string name="solo">Solo</string>
+    <string name="arm">Arm</string>
+    <string name="delete">Delete</string>
+    <string name="duplicate">Duplicate</string>
+    <string name="save">Save</string>
+    <string name="load_audio">Load Audio</string>
+    <string name="tempo">Tempo</string>
+    <string name="time_signature">Time Signature</string>
+    <string name="master_volume">Master Volume</string>
+</resources>
